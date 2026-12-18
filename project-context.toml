@@ -1,0 +1,5 @@
+[project]
+name = "board-off-pilot"
+
+[review]
+required_approvals = 0
